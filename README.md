@@ -74,6 +74,7 @@
 - [Модуль 6: DMA и обмен с памятью](modules/06-dma/README.md)
 - [Модуль 7: Видео и потоковая обработка](modules/07-video/README.md)
 - [Модуль 8: Интеграция и итоговый проект](modules/08-capstone/README.md)
+- [Модуль 9: Verilog/SystemVerilog, VHDL и выбор стандарта](modules/09-hdl-languages/README.md)
 
 ## Критерии приёмки
 
