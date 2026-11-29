@@ -17,3 +17,9 @@
 ### 19. SPI/I²C и плата расширения (опционально)
 
 В симуляции реализовать master с контролем ACK/таймаутов. На плате подключать только документированный и электрически совместимый модуль. Если модуля нет, работа завершается тестбенчем и внутренними статус-счётчиками.
+
+## Референсы
+
+- [Platform Designer: поддерживаемые интерфейсы Avalon-MM и Avalon-ST](https://docs.altera.com/r/docs/683609/26.1/quartus-prime-pro-edition-user-guide-platform-designer/platform-designer-interface-support)
+- [Руководство DE25-Standard](https://www.terasic.com.tw/cgi-bin/page/archive.pl?CategoryNo=1&Language=English&No=1354&PartNo=4) — память и выводы периферии на конкретной ревизии.
+- [Quartus Prime Pro: руководство по IP и Platform Designer](https://docs.altera.com/r/docs/683609/current)

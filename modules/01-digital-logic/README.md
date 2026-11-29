@@ -21,3 +21,8 @@
 ### 7. Двоичный, BCD и семисегментный вывод
 
 Сделать конвертер двоичного числа в десятичные цифры и драйвер индикатора согласно схеме платы. Проверить крайние значения и переполнение тестбенчем.
+
+## Референсы
+
+- [Руководство DE25-Standard](https://www.terasic.com.tw/cgi-bin/page/archive.pl?CategoryNo=1&Language=English&No=1354&PartNo=4) — полярности кнопок, LED и семисегментных индикаторов берите из раздела для своей ревизии.
+- [Altera Quartus Prime Pro: поддержка Verilog и SystemVerilog](https://docs.altera.com/r/docs/683236/25.3/quartus-prime-pro-edition-user-guide/verilog-and-systemverilog-synthesis-support)

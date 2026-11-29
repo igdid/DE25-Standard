@@ -21,3 +21,10 @@
 ### 33. Захват видео (опционально): композитный вход или MIPI
 
 Для композитного входа проверить совместимость аналогового видеодекодера и режимов платы по руководству. Для MIPI необходим совместимый модуль и его схема питания/распиновка; без него выполнить моделирование AXI/Avalon-ST-подобного потока. Практическая цель — приём кадров и проверка их checksum/метаданных, затем подача в ядро обработки.
+
+## Референсы
+
+- [Руководство DE25-Standard](https://www.terasic.com.tw/cgi-bin/page/archive.pl?CategoryNo=1&Language=English&No=1354&PartNo=4) — HDMI, MIPI и video decoder подключены по-разному в зависимости от платы и ревизии.
+- [Agilex 5 GTS HDMI PHY IP User Guide](https://docs.altera.com/r/docs/d986293/26.1/gts-hdmi-phy-ip-user-guide-agilex-3-and-agilex-5-fpgas-and-socs/feature-support) — сверьте поддержку IP для точного устройства.
+- [Agilex 5 MIPI D-PHY IP User Guide, функции и переходы к разделам](https://docs.altera.com/r/docs/817561/26.1/mipi-d-phy-ip-user-guide-agilextm-3-and-agilextm-5-fpgas/mipi-d-phy-ip-features) — PHY и интеграция CSI-2/DSI-2.
+- [Video and Vision Processing Suite IP User Guide](https://docs.altera.com/r/docs/683329/current) — потоковые видео-ядра и интерфейсы; доступность IP зависит от устройства/версии.

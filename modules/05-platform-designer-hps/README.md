@@ -23,3 +23,9 @@
 Разобрать, где размещены CPU- и FPGA-буферы, когда нужны cache clean/invalidate или некэшируемая область, как работают memory barriers и ownership. Воспроизвести контролируемый тест до и после корректной синхронизации. Не считать `volatile` заменой когерентности.
 
 Если совместимый Linux-образ или HPS toolchain отсутствует, лабораторные 21–24 можно выполнить частично по официальному reference design и симуляционной модели; получение/установка образа зависит от выбранной ревизии и курса.
+
+## Референсы
+
+- [Agilex 5 HPS Component Reference Manual](https://docs.altera.com/r/docs/813752/26.1/hard-processor-system-component-reference-manual-agilextm-5-socs/introduction-to-the-agilextm-5-hard-processor-system-component) — мосты, DDR, прерывания и конфигурация HPS-компонента.
+- [Terasic DE25-Standard: руководства и Linux BSP](https://www.terasic.com.tw/cgi-bin/page/archive.pl?CategoryNo=1&Language=English&No=1354&PartNo=4) — образ microSD и материалы для соответствующей ревизии.
+- [Platform Designer: Avalon/AXI интерфейсы и interconnect](https://docs.altera.com/r/docs/683609/26.1/quartus-prime-pro-edition-user-guide-platform-designer/platform-designer-interface-support)

@@ -17,3 +17,9 @@
 ### 11. Сборка проекта, Tcl и воспроизводимость
 
 Организовать RTL, constraints, тесты и README. Сохранить команды сборки/симуляции и проверить, что проект собирается после чистого пересоздания временных файлов. Не хранить закрытые ключи или секретные данные в репозитории.
+
+## Референсы
+
+- [Quartus Prime Pro: синтез Verilog и SystemVerilog](https://docs.altera.com/r/docs/683236/25.3/quartus-prime-pro-edition-user-guide/verilog-and-systemverilog-synthesis-support) — синтезируемые конструкции и стандарты HDL.
+- [Quartus Prime Pro: руководство пользователя](https://docs.altera.com/r/docs/683236/current) — разделы по RTL, компиляции и организации проекта.
+- [Questa-Altera FPGA Edition Simulation User Guide, версия 26.1](https://docs.altera.com/r/docs/730191/26.1/questa-altera-fpga-edition-simulation-user-guide/quartus-prime-pro-edition-user-guides) — настройка симуляции и Qrun.

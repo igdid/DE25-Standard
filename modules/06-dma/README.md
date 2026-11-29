@@ -19,3 +19,11 @@
 ### 28. Производительность и стресс-тест
 
 Измерить пропускную способность программным таймером HPS и счётчиками FPGA при разных размерах блока. Сравнить DMA с CPU-копированием, учесть cache maintenance, выравнивание, частоту и конкуренцию за DDR. Зафиксировать методику и погрешности; осциллограф не требуется.
+
+## Референсы
+
+- [Agilex 5 HPS Technical Reference Manual: DMA Controller](https://docs.altera.com/r/docs/814346/26.1/hard-processor-system-technical-reference-manual-agilex-5-socs/dma-controller-features) — функции и ограничения встроенного HPS DMA.
+- [Agilex 5 HPS Component Reference Manual](https://docs.altera.com/r/docs/813752/current) — интерфейсы HPS-FPGA, DMA request signals и путь к памяти.
+- [Platform Designer: memory-mapped и streaming интерфейсы](https://docs.altera.com/r/docs/683609/26.1/quartus-prime-pro-edition-user-guide-platform-designer/platform-designer-interface-support)
+
+Проверяйте поддержку конкретного DMA IP и конфигурации в Quartus 26.1 и reference design для своей ревизии платы; общая документация семейства не гарантирует, что каждый вариант IP пригоден для DE25-Standard.

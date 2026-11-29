@@ -17,3 +17,9 @@
 ### 15. Внутренняя отладка без внешнего анализатора
 
 Добавить status-регистры и счётчики событий; при наличии места — Signal Tap с триггером на ошибочное состояние/событие. Триггеры и данные сверить с симуляцией. Зафиксировать потребление памяти Signal Tap и ограничения метода.
+
+## Референсы
+
+- [Quartus Prime Pro 26.1: управление временными ограничениями](https://docs.altera.com/r/docs/683463/26.1/quartus-prime-pro-edition-user-guide/managing-timing-constraints)
+- [Quartus Prime Pro 26.1: отладка через JTAG и Signal Tap](https://docs.altera.com/r/docs/683819/26.1/quartus-prime-pro-edition-user-guide-debug-tools/debug-via-jtag)
+- [Quartus Prime Pro: руководство по проектированию и синтезу](https://docs.altera.com/r/docs/683236/current)

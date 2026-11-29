@@ -17,3 +17,8 @@
 **Шаги:** соединить встроенный USB-Blaster III на плате с компьютером USB-C кабелем, который передаёт данные, включить питание платы и открыть Programmer. Проверить обнаруженную JTAG-цепочку, добавить `.sof`, выбрать только SRAM/FPGA конфигурацию и загрузить. Отдельный USB-Blaster покупать или подключать не нужно. Проверить, что после перезапуска питания FPGA возвращается в исходное состояние.
 
 **Проверка:** успешные сообщения Programmer и наблюдаемое изменение LED. Никаких операций с флеш-памятью или security provisioning.
+
+## Референсы
+
+- [Руководство пользователя и Resource Package DE25-Standard](https://www.terasic.com.tw/cgi-bin/page/archive.pl?CategoryNo=1&Language=English&No=1354&PartNo=4) — выберите ревизию платы.
+- [Altera Quartus Prime Pro: загрузка `.sof` по JTAG](https://docs.altera.com/r/docs/683039/25.3.1/quartus-prime-pro-edition-user-guide/basic-device-configuration-steps)
